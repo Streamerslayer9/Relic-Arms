@@ -1,0 +1,76 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "relicarms:item/tidecaller"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        55
+      ],
+      "translation": [
+        -0.0,
+        4.28,
+        0.46
+      ],
+      "scale": [
+        1.534,
+        1.534,
+        1.534
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -55
+      ],
+      "translation": [
+        -0.0,
+        4.28,
+        0.46
+      ],
+      "scale": [
+        1.534,
+        1.534,
+        1.534
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        2.52,
+        0.89
+      ],
+      "scale": [
+        0.996,
+        0.996,
+        0.996
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        2.52,
+        0.89
+      ],
+      "scale": [
+        0.996,
+        0.996,
+        0.996
+      ]
+    }
+  }
+}

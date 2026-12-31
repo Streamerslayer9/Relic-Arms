@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ZI ",
+    "ZI ",
+    " S "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "Z": {
+      "item": "minecraft:redstone_block"
+    }
+  },
+  "result": {
+    "id": "relicarms:bloodthirst",
+    "count": 1
+  }
+}

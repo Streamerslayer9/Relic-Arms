@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_diamond": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:diamond"
+          }
+        ]
+      }
+    },
+    "has_iron_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:iron_block"
+          }
+        ]
+      }
+    },
+    "unlocked": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "relicarms:runeforged_hammer"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_diamond",
+      "has_iron_block",
+      "unlocked"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "relicarms:runeforged_hammer"
+    ]
+  }
+}

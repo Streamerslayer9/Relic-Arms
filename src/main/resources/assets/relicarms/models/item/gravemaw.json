@@ -1,0 +1,76 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "relicarms:item/gravemaw"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        55
+      ],
+      "translation": [
+        0.0,
+        3.32,
+        0.62
+      ],
+      "scale": [
+        0.936,
+        0.936,
+        0.936
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -55
+      ],
+      "translation": [
+        0.0,
+        3.32,
+        0.62
+      ],
+      "scale": [
+        0.936,
+        0.936,
+        0.936
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        2.69,
+        0.95
+      ],
+      "scale": [
+        0.752,
+        0.752,
+        0.752
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        2.69,
+        0.95
+      ],
+      "scale": [
+        0.752,
+        0.752,
+        0.752
+      ]
+    }
+  }
+}

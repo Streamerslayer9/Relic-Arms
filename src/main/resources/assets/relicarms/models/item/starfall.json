@@ -1,0 +1,76 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "relicarms:item/starfall"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        55
+      ],
+      "translation": [
+        0.0,
+        1.49,
+        0.94
+      ],
+      "scale": [
+        1.092,
+        1.092,
+        1.092
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -55
+      ],
+      "translation": [
+        0.0,
+        1.49,
+        0.94
+      ],
+      "scale": [
+        1.092,
+        1.092,
+        1.092
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        1.12,
+        0.37
+      ],
+      "scale": [
+        0.818,
+        0.818,
+        0.818
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        1.12,
+        0.37
+      ],
+      "scale": [
+        0.818,
+        0.818,
+        0.818
+      ]
+    }
+  }
+}

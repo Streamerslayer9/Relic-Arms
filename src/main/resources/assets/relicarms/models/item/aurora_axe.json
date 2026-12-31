@@ -1,0 +1,76 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "relicarms:item/aurora_axe"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        55
+      ],
+      "translation": [
+        -0.0,
+        4.94,
+        0.34
+      ],
+      "scale": [
+        1.305,
+        1.305,
+        1.305
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -55
+      ],
+      "translation": [
+        -0.0,
+        4.94,
+        0.34
+      ],
+      "scale": [
+        1.305,
+        1.305,
+        1.305
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        3.1,
+        1.1
+      ],
+      "scale": [
+        0.881,
+        0.881,
+        0.881
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        3.1,
+        1.1
+      ],
+      "scale": [
+        0.881,
+        0.881,
+        0.881
+      ]
+    }
+  }
+}

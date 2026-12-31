@@ -1,0 +1,76 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "relicarms:item/prism_karambit"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        55
+      ],
+      "translation": [
+        0.0,
+        -1.17,
+        1.81
+      ],
+      "scale": [
+        0.268,
+        0.268,
+        0.268
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -55
+      ],
+      "translation": [
+        0.0,
+        -1.17,
+        1.81
+      ],
+      "scale": [
+        0.268,
+        0.268,
+        0.268
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        -0.65,
+        0.28
+      ],
+      "scale": [
+        0.351,
+        0.351,
+        0.351
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        -0.65,
+        0.28
+      ],
+      "scale": [
+        0.351,
+        0.351,
+        0.351
+      ]
+    }
+  }
+}

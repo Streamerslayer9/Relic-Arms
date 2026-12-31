@@ -1,0 +1,76 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "relicarms:item/barbed_bat"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        55
+      ],
+      "translation": [
+        0.0,
+        3.46,
+        0.6
+      ],
+      "scale": [
+        0.687,
+        0.687,
+        0.687
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -55
+      ],
+      "translation": [
+        0.0,
+        3.46,
+        0.6
+      ],
+      "scale": [
+        0.687,
+        0.687,
+        0.687
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        3.47,
+        1.23
+      ],
+      "scale": [
+        0.642,
+        0.642,
+        0.642
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        3.47,
+        1.23
+      ],
+      "scale": [
+        0.642,
+        0.642,
+        0.642
+      ]
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "relicarms:item/gale_glaive"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        55
+      ],
+      "translation": [
+        0.0,
+        2.96,
+        2.04
+      ],
+      "scale": [
+        1.646,
+        1.646,
+        1.646
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -55
+      ],
+      "translation": [
+        0.0,
+        2.96,
+        2.04
+      ],
+      "scale": [
+        1.646,
+        1.646,
+        1.646
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        1.15,
+        1.27
+      ],
+      "scale": [
+        1.023,
+        1.023,
+        1.023
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        1.15,
+        1.27
+      ],
+      "scale": [
+        1.023,
+        1.023,
+        1.023
+      ]
+    }
+  }
+}

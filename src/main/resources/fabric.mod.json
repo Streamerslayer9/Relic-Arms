@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "relicarms",
+  "version": "${version}",
+  "name": "Relic Arms",
+  "description": "Fifteen craftable fantasy weapons with abilities.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.relic.RelicArms"],
+    "client": ["dev.relic.client.RelicArmsClient"]
+  },
+  "mixins": [{ "config": "relicarms.mixins.json", "environment": "client" }],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
